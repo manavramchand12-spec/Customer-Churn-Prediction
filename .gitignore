@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+*.nb.html
+
+# PyCharm
+.pycharm_helpers/
+*.jb6
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+streamlit.log
+
+# Data files (uncomment if you want to exclude large data files)
+# data/raw/*.xlsx
+# data/processed/*.csv
+
+# Model files (uncomment if you want to exclude large model files from version control)
+# models/*.pkl
+
+# OS specific
+Thumbs.db
+.DS_Store
+
+# IDE plugins
+.pylint.d/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pytest_cache/
+.coverage
+htmlcov/
+
+# local testing
+test_*.py
+*_test.py
